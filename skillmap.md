@@ -17,7 +17,7 @@
 * tags: easy
 * next: space-activity2
 
-* url: https://github.com/microsoft/pxt-skillmap-sample/tutorials/space/activity1
+* url: https://github.com/davidtitherley/beginnerskillmap/pxt-skillmap-sample/tutorials/space/activity1
 * imageUrl: https://raw.githubusercontent.com/microsoft/pxt-skillmap-sample/main/img/space/activity1.png
 
 ### space-activity2
@@ -28,7 +28,7 @@
 * tags: easy, projectiles, kinds
 * next: space-activity3
 
-* url: https://github.com/microsoft/pxt-skillmap-sample/tutorials/space/activity2
+* url: https://github.com/davidtitherley/beginnerskillmap/tutorials/space/activity2
 * imageUrl: https://raw.githubusercontent.com/microsoft/pxt-skillmap-sample/main/img/space/activity2.png
 
 ### space-activity3
@@ -39,7 +39,7 @@
 * tags: easy, enemies, kinds
 * next: space-activity4
 
-* url: https://github.com/microsoft/pxt-skillmap-sample/tutorials/space/activity3
+* url: https://github.com/davidtitherley/beginnerskillmap/tutorials/space/activity3
 * imageUrl: https://raw.githubusercontent.com/microsoft/pxt-skillmap-sample/main/img/space/activity3.png
 
 ### space-activity4
